@@ -2,3 +2,5 @@ node_modules
 dist
 .env
 *.pem
+
+package-lock.json
