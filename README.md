@@ -143,7 +143,9 @@ cd ~/app
 git pull
 npm install
 npm run build
-pm2 restart ec2-app
+
+
+
 ```
 
 ## Troubleshooting
@@ -183,3 +185,23 @@ Work from the inside out and stop at the first failure:
 ## License
 
 ISC
+
+
+
+
+
+interview clear -> 
+1. javascipt 
+2. nodejs
+3. expressjs 
+4. docker 
+5. github 
+6. typescipt
+7. ngnix 
+8. config of ec2 
+
+local developemtn -> deploy site ye use 
+1. vscode 
+2. node 
+3. express 
+4. mongodb 
